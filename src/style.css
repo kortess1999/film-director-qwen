@@ -170,17 +170,17 @@ body {
 }
 
 .featured-project .video-title {
-  color: #ffffff !important;
+  color: #000000 !important;
   font-size: 2rem;
 }
 
 .featured-project .video-description {
-  color: #ffffff !important;
+  color: #000000 !important;
   font-size: 1.1rem;
 }
 
 .featured-project .video-genre {
-  background: rgba(255, 255, 255, 0.25) !important;
+  background: #000000 !important;
   color: #ffffff !important;
 }
 
