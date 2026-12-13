@@ -33,21 +33,21 @@ defineProps({
 
 <style scoped>
 .featured-card {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.15);
   backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
 }
 
-.featured-card .video-title {
-  color: white;
+.featured-card :deep(.video-title) {
+  color: #ffffff;
 }
 
-.featured-card .video-description {
-  color: rgba(255, 255, 255, 0.9);
+.featured-card :deep(.video-description) {
+  color: rgba(255, 255, 255, 0.95);
 }
 
-.featured-card .video-genre {
-  background: rgba(255, 255, 255, 0.2);
-  color: white;
+.featured-card :deep(.video-genre) {
+  background: rgba(255, 255, 255, 0.25);
+  color: #ffffff;
 }
 </style>
