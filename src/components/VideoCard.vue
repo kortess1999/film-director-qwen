@@ -32,22 +32,4 @@ defineProps({
 </template>
 
 <style scoped>
-.featured-card {
-  background: rgba(255, 255, 255, 0.15);
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.3);
-}
-
-.featured-card :deep(.video-title) {
-  color: #ffffff;
-}
-
-.featured-card :deep(.video-description) {
-  color: rgba(255, 255, 255, 0.95);
-}
-
-.featured-card :deep(.video-genre) {
-  background: rgba(255, 255, 255, 0.25);
-  color: #ffffff;
-}
 </style>

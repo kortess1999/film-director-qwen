@@ -163,14 +163,25 @@ body {
   margin-bottom: 60px;
 }
 
+.featured-project .video-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
 .featured-project .video-title {
-  color: white;
+  color: #ffffff !important;
   font-size: 2rem;
 }
 
 .featured-project .video-description {
-  color: rgba(255, 255, 255, 0.9);
+  color: #ffffff !important;
   font-size: 1.1rem;
+}
+
+.featured-project .video-genre {
+  background: rgba(255, 255, 255, 0.25) !important;
+  color: #ffffff !important;
 }
 
 /* Contact Section */
