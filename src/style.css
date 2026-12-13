@@ -93,11 +93,12 @@ body {
 }
 
 .video-card {
-  background: #f8f9fa;
+  background: #ffffff;
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #e0e0e0;
 }
 
 .video-card:hover {
@@ -129,7 +130,7 @@ body {
   font-size: 1.5rem;
   font-weight: 600;
   margin-bottom: 15px;
-  color: #333;
+  color: #1a1a1a;
 }
 
 .video-meta {
@@ -148,7 +149,7 @@ body {
 }
 
 .video-description {
-  color: #666;
+  color: #2d2d2d;
   line-height: 1.7;
   font-size: 0.95rem;
 }
@@ -162,14 +163,33 @@ body {
   margin-bottom: 60px;
 }
 
+.featured-project .video-card {
+  background: rgba(255, 255, 255, 0.15) !important;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+}
+
 .featured-project .video-title {
-  color: white;
+  color: #000000 !important;
   font-size: 2rem;
 }
 
 .featured-project .video-description {
-  color: rgba(255, 255, 255, 0.9);
+  color: #000000 !important;
   font-size: 1.1rem;
+}
+
+.featured-project .video-genre {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+.featured-project .video-info {
+  background: transparent !important;
+}
+
+.featured-project .video-meta {
+  background: transparent !important;
 }
 
 /* Contact Section */
